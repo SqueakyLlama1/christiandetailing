@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an Appointment | Christian Detailing</title>
+    <link rel="stylesheet" href="src/index.css">
+    <link rel="stylesheet" href="src/book.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <img src="img/logo.png" alt="Christian Detailing Logo" class="logo">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="calendar-controls">
+                    <h2 id="headerDate">Loading...</h2>
+                </div>
+                
+                <div class="calendar-card">
+                    <div class="calendar-grid" id="grid"></div>
+                </div>
+                
+                <div class="info-box" style="margin-top: 20px;">
+                    <h3>Booking Info</h3>
+                    <p>Green days indicate available slots. Please contact me to finalize your time.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Christian Detailing | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="src/calendar.js"></script>
+</body>
+</html>

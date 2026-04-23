@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Availability Editor | Christian Detailing</title>
+    <link rel="stylesheet" href="src/index.css">
+    <link rel="stylesheet" href="src/book.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <img src="img/logo.png" alt="Logo" class="logo">
+        </div>
+        <nav class="nav">
+            <a href="book.html">View Public Calendar</a>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="calendar-controls">
+                    <h2 id="headerDate">Editor Mode</h2>
+                    <button class="btn-main" onclick="downloadJSON()">Download JSON</button>
+                </div>
+                
+                <div class="calendar-card">
+                    <div class="calendar-grid" id="grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="modal-overlay" id="modal">
+            <div class="sheet">
+                <div class="handle"></div>
+                <h3 id="editingDayLabel">Availability</h3>
+                
+                <div class="slider-group">
+                    <label>From: <span id="fromVal">09:00</span></label>
+                    <input type="range" id="fromSlider" min="0" max="23" value="9" oninput="updateTimes()">
+                </div>
+                
+                <div class="slider-group">
+                    <label>To: <span id="toVal">17:00</span></label>
+                    <input type="range" id="toSlider" min="0" max="23" value="17" oninput="updateTimes()">
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="btn-main" onclick="saveDay()">Set Available</button>
+                    <button class="btn-main btn-danger" onclick="removeDay()">Remove</button>
+                    <button class="btn-cancel" onclick="closeModal()">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script src="src/calendar.js"></script>
+</body>
+</html>
